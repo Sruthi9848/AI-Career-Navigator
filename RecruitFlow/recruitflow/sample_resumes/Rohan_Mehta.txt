@@ -1,0 +1,20 @@
+Rohan Mehta
+rohan.mehta@example.com | Pune
+
+SUMMARY
+Data scientist with 3 years of experience in forecasting and analytics.
+
+EXPERIENCE
+Data Scientist, RetailIQ (2022 - present)
+- Built demand forecasting models using time series methods, Python and scikit-learn.
+- Created dashboards in Power BI and Tableau; wrote complex SQL on Snowflake.
+- Ran A/B tests and reported statistics to product teams.
+
+Data Analyst, FinEdge (2020 - 2022)
+- Automated ETL jobs with Airflow and pandas.
+
+EDUCATION
+B.E. Computer Engineering, Pune University
+
+SKILLS
+Python, SQL, pandas, numpy, scikit-learn, Power BI, Tableau, Airflow, Snowflake, statistics

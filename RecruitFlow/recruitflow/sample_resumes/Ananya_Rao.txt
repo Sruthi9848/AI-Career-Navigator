@@ -1,0 +1,21 @@
+Ananya Rao
+ananya.rao@example.com | Bengaluru
+
+SUMMARY
+Machine learning engineer with 5 years of experience building NLP and recommendation systems in production.
+
+EXPERIENCE
+Senior ML Engineer, ShopSphere (2021 - present)
+- Built a ranking model with PyTorch and XGBoost that lifted click-through rate by 12%.
+- Designed RAG pipelines with LangChain, FAISS and Sentence-BERT for product search.
+- Deployed models on AWS SageMaker with Docker and CI/CD; monitored drift with MLOps tooling.
+- Mentored 3 junior engineers.
+
+ML Engineer, DataNest (2019 - 2021)
+- Fine-tuned BERT for intent classification; worked with Python, SQL, pandas and scikit-learn.
+
+EDUCATION
+M.Tech Computer Science, IIT Madras
+
+SKILLS
+Python, SQL, PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face, LangChain, AWS, Docker, Git

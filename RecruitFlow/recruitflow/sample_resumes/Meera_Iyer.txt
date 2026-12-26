@@ -1,0 +1,20 @@
+Meera Iyer
+meera.iyer@example.com | Chennai
+
+SUMMARY
+Applied scientist, 4 years of experience in large language models and generative AI.
+
+EXPERIENCE
+Applied Scientist, LinguaLabs (2022 - present)
+- Fine-tuned open LLMs with LoRA and built retrieval-augmented generation systems on a vector database (Pinecone).
+- Built multi-agent workflows with LangGraph and Groq APIs; set up prompt engineering and evaluation harnesses.
+- Served models with FastAPI on GCP and Kubernetes.
+
+Research Engineer, AI Studio (2020 - 2022)
+- Transformers for text classification with PyTorch and Hugging Face; spaCy and NLTK pipelines.
+
+EDUCATION
+M.S. Artificial Intelligence, University of Edinburgh
+
+SKILLS
+Python, PyTorch, Hugging Face, LangGraph, RAG, LLM, LoRA, FastAPI, GCP, Kubernetes, Pinecone, NLP

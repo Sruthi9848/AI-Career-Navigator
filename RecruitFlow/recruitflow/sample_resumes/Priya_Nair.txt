@@ -1,0 +1,17 @@
+Priya Nair
+priya.nair@example.com | Hyderabad
+
+SUMMARY
+Recent graduate with 1 year of internship experience in machine learning.
+
+EXPERIENCE
+ML Intern, VisionTech (2024 - 2025)
+- Trained image classifiers using TensorFlow and Keras; computer vision with OpenCV.
+- Wrote data cleaning scripts in Python and pandas; used Git daily.
+- Built a Streamlit demo for the team.
+
+EDUCATION
+B.Tech Computer Science, JNTU Hyderabad
+
+SKILLS
+Python, TensorFlow, Keras, OpenCV, pandas, numpy, Streamlit, Git, machine learning

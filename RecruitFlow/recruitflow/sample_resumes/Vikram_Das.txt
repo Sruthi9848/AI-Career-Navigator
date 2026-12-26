@@ -1,0 +1,17 @@
+Vikram Das
+vikram.das@example.com | Mumbai
+
+SUMMARY
+Backend and data engineer with 6 years of experience, now moving into MLOps.
+
+EXPERIENCE
+Senior Data Engineer, CloudBridge (2019 - present)
+- Built streaming pipelines on Kafka and Spark; managed data on AWS, Snowflake and PostgreSQL.
+- Containerised services with Docker and Kubernetes; automated infrastructure with Terraform and CI/CD.
+- Set up model deployment pipelines with MLflow-style tooling for the data science team (MLOps).
+
+EDUCATION
+B.E. Computer Science, VJTI Mumbai
+
+SKILLS
+Python, Java, SQL, Spark, Kafka, AWS, Docker, Kubernetes, Terraform, PostgreSQL, MLOps

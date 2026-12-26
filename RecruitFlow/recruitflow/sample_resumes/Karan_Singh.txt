@@ -1,0 +1,16 @@
+Karan Singh
+karan.singh@example.com | Delhi
+
+SUMMARY
+Frontend developer with 4 years of experience creating responsive web apps.
+
+EXPERIENCE
+Frontend Developer, PixelWorks (2021 - present)
+- Built React and TypeScript dashboards; wrote REST API clients with JavaScript and Node.js.
+- Improved page speed by 35%; worked in Agile teams with Git and CI/CD.
+
+EDUCATION
+B.Tech Information Technology, DTU
+
+SKILLS
+JavaScript, TypeScript, React, Node.js, GraphQL, Git, Agile
